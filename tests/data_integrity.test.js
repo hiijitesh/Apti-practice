@@ -11,13 +11,13 @@ describe('Data Integrity Tests', () => {
     assert.ok(fs.existsSync(questionsPath), 'public/data/questions.json should exist');
   });
 
-  test('questions file contains 3175 questions with unique IDs', () => {
+  test('questions file contains 3213 questions with unique IDs', () => {
     const questions = JSON.parse(fs.readFileSync(questionsPath, 'utf8'));
 
-    assert.equal(questions.length, 3175, 'Questions file should contain 3175 questions');
+    assert.equal(questions.length, 3213, 'Questions file should contain 3213 questions');
 
     const questionIds = new Set(questions.map(q => q.id));
-    assert.equal(questionIds.size, 3175, 'All question IDs must be unique');
+    assert.equal(questionIds.size, 3213, 'All question IDs must be unique');
   });
 
   test('every question adheres strictly to CBT schema', () => {
@@ -42,21 +42,21 @@ describe('Data Integrity Tests', () => {
     });
   });
 
-  test('subject distribution: 1344 Aptitude and 1831 Science across 54 chapters', () => {
+  test('subject distribution: 1344 Aptitude and 1869 Science across 55 chapters', () => {
     const questions = JSON.parse(fs.readFileSync(questionsPath, 'utf8'));
     const apti = questions.filter(q => q.subject === 'Quantitative Aptitude');
     const science = questions.filter(q => q.subject === 'General Science');
 
     assert.equal(apti.length, 1344, 'Quantitative Aptitude must have 1344 questions');
-    assert.equal(science.length, 1831, 'General Science must have 1831 questions');
+    assert.equal(science.length, 1869, 'General Science must have 1869 questions');
 
     const chapters = new Set(questions.map(q => q.chapter));
-    assert.equal(chapters.size, 54, 'Total unique chapters must be 54');
+    assert.equal(chapters.size, 55, 'Total unique chapters must be 55');
 
     const aptiChapters = new Set(apti.map(q => q.chapter));
     const sciChapters = new Set(science.map(q => q.chapter));
     assert.equal(aptiChapters.size, 17, 'Aptitude must have 17 chapters');
-    assert.equal(sciChapters.size, 37, 'General Science must have 37 chapters');
+    assert.equal(sciChapters.size, 38, 'General Science must have 38 chapters');
   });
 
   test('diagrams are attached to questions and existing png files', () => {
@@ -69,7 +69,7 @@ describe('Data Integrity Tests', () => {
     });
   });
 
-  test('zero duplicate question stems across all 54 chapters', () => {
+  test('zero duplicate question stems across all 55 chapters', () => {
     const questions = JSON.parse(fs.readFileSync(questionsPath, 'utf8'));
     const chapters = [...new Set(questions.map(q => q.chapter))];
     chapters.forEach(ch => {

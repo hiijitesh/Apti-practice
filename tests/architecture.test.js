@@ -17,7 +17,7 @@ describe('Modular Architecture & Repositories Unit Tests', () => {
   test('QuestionRepository getChapters returns precomputed chapter summaries', () => {
     const chapters = questionRepository.getChapters();
     assert.ok(Array.isArray(chapters));
-    assert.equal(chapters.length, 54);
+    assert.equal(chapters.length, 55);
     assert.ok(chapters[0].name);
     assert.ok(chapters[0].count > 0);
   });

@@ -60,16 +60,17 @@
     ...RK_EXTRA_CHAPTER_ORDER
   ];
 
-  // Science Magnet: Physics, then Chemistry, then Biology, each in the order of the teacher's
-  // merged PDFs (AScience_Magnet/ALL/*.pdf table of contents). Top 300 comes after all three.
+  // Science Magnet: Physics, then Chemistry, then Biology, in the syllabus order the user set.
+  // Top 300 comes after all three.
   const SCIENCE_CHAPTER_ORDER = [
-    'Reflection of Light', 'Refraction', 'Prism', 'Human Eye', 'Sound', 'Motion',
-    'Work, Energy and Power', 'Gravitation', 'Electricity', 'Magnetic Effect of Current', 'Earth',
-    'Matter', 'Classification of Matter', 'Chemical Reactions and Equations', 'Acids, Bases and Salt',
-    'Metals and Non-Metals', 'Carbon and its Compounds', 'Atom and Molecule', 'Structure of Atom',
-    'Cell', 'Tissue', 'Nutrition', 'Digestive System', 'Blood', 'Circulatory System', 'Respiratory System',
-    'Excretory System', 'Nervous System', 'Endocrine System', 'Reproduction in Organisms', 'Heredity',
-    'Botany', 'Classification of Organisms', 'Improvement in Food Resources', 'Environment', 'Biology Tests',
+    'Reflection of Light', 'Refraction', 'Prism', 'Human Eye', 'Electricity', 'Magnetic Effect of Current',
+    'Work, Energy and Power', 'Motion', 'Unit & Measurement', 'Gravitation', 'Sound', 'Earth',
+    'Atom and Molecule', 'Structure of Atom', 'Chemical Reactions and Equations', 'Carbon and its Compounds',
+    'Metals and Non-Metals', 'Acids, Bases and Salt', 'Matter', 'Classification of Matter',
+    'Cell', 'Tissue', 'Reproduction in Organisms', 'Heredity', 'Botany', 'Environment',
+    'Nutrition', 'Digestive System', 'Blood', 'Circulatory System', 'Respiratory System', 'Excretory System',
+    'Nervous System', 'Endocrine System', 'Classification of Organisms', 'Improvement in Food Resources',
+    'Biology Tests',
     'Top 300 Questions'
   ];
 

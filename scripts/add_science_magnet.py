@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Add the Science Magnet questions that were missing from public/data/questions.json:
-  Physics/Earth.pdf, Bio/Biology Tests.pdf, Top300 science/300 Questions Part 10-17.pdf
+  Physics/Earth.pdf, Bio/Biology Tests.pdf, Top300 science/300 Questions Part 10-17.pdf,
+  and Unit & Measurement Parts 1-3 (merged into one chapter)
 
 Text comes from scripts/extract_science_magnet.py (English-only, colour-filtered).
 Answers are NOT in the PDFs as text (handwritten ticks), so ANSWERS below was built by
@@ -30,7 +31,10 @@ SOURCES = [  # (folder, file, chapter, id slug, subSubject or None for per-quest
     ("Physics", "Earth", "Earth", "earth", "Physics"),
     ("Bio", "Biology Tests", "Biology Tests", "biology_tests", "Biology"),
 ] + [("Top300 science", f"300 Questions {'part' if n == 11 else 'Part'} {n}", "Top 300 Questions", "top300", None)
-     for n in range(10, 18)]
+     for n in range(10, 18)] + [
+    ("", f, "Unit & Measurement", "unit_and_measurement", "Physics")
+    for f in ("Unit & Measurement-Part-1", "Unit & Measurement-Nirman Batch 2026 Part 2",
+              "Unit & MeasurementNirman Batch 2026 Part 3")]
 
 # Identical to a question already in the bank (same stem; the source PDFs repeat them).
 SKIP = {("Biology Tests", 3), ("Biology Tests", 17), ("Biology Tests", 51), ("Biology Tests", 59),
@@ -231,6 +235,44 @@ B P | Load between fulcrum and effort: class II lever.
 D B | Mosses and liverworts are bryophytes.
 C P | v = 15 m/s; P = (1/2 x 800 x 225)/9 = 10000 W = 10 kW.
 C P | m = v/u: -2 = 40/u, u = -20 cm; with u = -X, X = +20 cm.
+C
+C
+C
+C
+C
+D
+D
+B
+D
+A
+A
+D
+D
+D
+D
+D
+A
+B
+B
+C
+B
+B
+C
+B
+B | 5 µs = 5 × 10⁻⁶ s (the slide's working; the tick strays onto C).
+C
+A | 2.4 × 10⁶ mm × 10⁻³ = 2.4 × 10³ m (the slide's working; the tick strays onto B).
+B
+A
+A
+B
+A | 6 × 10⁹ m = 6 × 10³ × 10⁶ m = 6 × 10³ Mm (the slide's working; the tick strays onto B).
+B
+B
+D
+C
+C
+C
 """
 
 # Fixes to the extracted text, by (pdf, page); None keeps the extracted value.
@@ -248,6 +290,16 @@ FIX = {
     ("300 Questions Part 13", 4): {"options": ["300", "450", "600", "900"]},
     ("300 Questions Part 14", 4): {"options": ["Only 1", "None", "Only 2", "Both of 1, 2"]},
     ("300 Questions Part 17", 8): {"options": ["−80 cm", "−20 cm", "+20 cm", "+80 cm"]},
+    ("Unit & Measurement-Part-1", 8): {"exam": "RRB NTPC Stage II 28.04.2016 (Shift-I)"},
+    ("Unit & Measurement-Part-1", 13): {"question": "Which of the following is not a fundamental quantity?", "exam": "Railway ALP/ Tech 2018",
+                                         "options": ["Mass", "Temperature", "Speed", "Length"]},
+    ("Unit & Measurement-Part-1", 14): {"question": "Which of the following statements is/are correct?\nI) The mass of an object is the same as its weight.\nII) The mass of an object is not the same as its weight.\nIII) Mass is a scalar quantity, whereas weight is a vector quantity.",
+                                         "options": ["Statements I and III", "Statements III", "Statements I and II", "Statements II and III"]},
+    ("Unit & Measurement-Nirman Batch 2026 Part 2", 5): {"options": ["10", "5", "4", "7"]},
+    ("Unit & Measurement-Nirman Batch 2026 Part 2", 7): {"question": "What are the SI units of mass and weight of a body respectively?", "exam": "RRB Technician Grade III 27-12-2024 (Shift-1)"},
+    ("Unit & Measurement-Nirman Batch 2026 Part 2", 9): {"question": "What is the unit of pressure?", "exam": "RRB Technician Grade III 24-12-2024 (Shift-1)"},
+    ("Unit & Measurement-Nirman Batch 2026 Part 2", 20): {"question": "'Gallon' is commonly used for:", "options": ["Speed", "A container", "As a measure of volume", "To express containers in terms of barrels"]},
+    ("Unit & Measurement-Nirman Batch 2026 Part 2", 21): {"question": "One micron = ___________ cm."},
 }
 # Answers that disagree with the source's own key/tick, or a key that is ambiguous: keep flagged for review.
 REVIEW = {("Biology Tests", 49)}
@@ -265,7 +317,7 @@ def drafts():
 def main():
     rows = [l for l in ANSWERS.strip().split("\n")]
     items = list(drafts())
-    assert len(items) == len(rows) == 190, (len(items), len(rows))
+    assert len(items) == len(rows) == 228, (len(items), len(rows))
     data = json.load(open(QFILE, encoding="utf-8"))
     ours = {f"Science Magnet · {name}" for _, name, *_ in SOURCES}
     data = [q for q in data if q.get("source", {}).get("file") not in ours or q["id"] in KEEP_EXISTING]  # idempotent re-run

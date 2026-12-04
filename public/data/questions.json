@@ -79470,5 +79470,955 @@
       "options": true,
       "key": null
     }
+  },
+  {
+    "id": "sci_unit_and_measurement_q001",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which of the following is a scalar quantity?",
+    "options": [
+      "Momentum",
+      "Force",
+      "Mass",
+      "Velocity"
+    ],
+    "correctAnswer": 2,
+    "explanation": "RRB NTPC 28.12.2020 (Shift-II) | Slide: Page 7",
+    "slidePage": 7,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Part-1",
+      "page": 7
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q002",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "What is an example of a vector quantity?",
+    "options": [
+      "Mass",
+      "Temperature",
+      "Velocity",
+      "Length"
+    ],
+    "correctAnswer": 2,
+    "explanation": "RRB NTPC Stage II 28.04.2016 (Shift-I) | Slide: Page 8",
+    "slidePage": 8,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Part-1",
+      "page": 8
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q003",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which of the following describes the nature of the average speed?",
+    "options": [
+      "It is a vector quantity (magnitude and direction).",
+      "It can be negative.",
+      "It is a scalar quantity (only magnitude).",
+      "It is always equal to or less than the average velocity."
+    ],
+    "correctAnswer": 2,
+    "explanation": "RRB Group-D, 15/12/2025 (Shift-3) | Slide: Page 9",
+    "slidePage": 9,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Part-1",
+      "page": 9
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q004",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which of the following is NOT true about kinetic energy?",
+    "options": [
+      "It depends on motion.",
+      "It is a scalar quantity.",
+      "It depends on direction of motion.",
+      "It can never be negative."
+    ],
+    "correctAnswer": 2,
+    "explanation": "RRB Group-D, 09/01/2026 (Shift-3) | Slide: Page 10",
+    "slidePage": 10,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Part-1",
+      "page": 10
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q005",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which of the following is not a fundamental quantity?",
+    "options": [
+      "Mass",
+      "Temperature",
+      "Speed",
+      "Length"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Railway ALP/ Tech 2018 | Slide: Page 13",
+    "slidePage": 13,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Part-1",
+      "page": 13
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": true
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q006",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which of the following statements is/are correct?\nI) The mass of an object is the same as its weight.\nII) The mass of an object is not the same as its weight.\nIII) Mass is a scalar quantity, whereas weight is a vector quantity.",
+    "options": [
+      "Statements I and III",
+      "Statements III",
+      "Statements I and II",
+      "Statements II and III"
+    ],
+    "correctAnswer": 3,
+    "explanation": "ALP 26 Nov 2024 2nd Shift | Slide: Page 14",
+    "slidePage": 14,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Part-1",
+      "page": 14
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": true
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q007",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which statement is INCORRECT regarding mass and weight?",
+    "options": [
+      "Mass is the measure of inertia, weight is the force due to gravity.",
+      "Mass has SI unit kg, weight has SI unit newton.",
+      "Mass is scalar, weight is vector.",
+      "Mass varies from place to place, weight remains constant."
+    ],
+    "correctAnswer": 3,
+    "explanation": "RRB Group-D, 24/12/2025 (Shift-1) | Slide: Page 15",
+    "slidePage": 15,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Part-1",
+      "page": 15
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q008",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which of the following is the symbol for mole in SI system?",
+    "options": [
+      "g",
+      "mol",
+      "kg",
+      "mg"
+    ],
+    "correctAnswer": 1,
+    "explanation": "RRB JE 28.06.2019 (Shift-III) | Slide: Page 21",
+    "slidePage": 21,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Part-1",
+      "page": 21
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q009",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which of the following is the SI unit of temperature?",
+    "options": [
+      "Degree",
+      "Celsius",
+      "Fahrenheit",
+      "Kelvin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "RRB Group-D 15-11-2018 (Shift-II) | Slide: Page 22",
+    "slidePage": 22,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Part-1",
+      "page": 22
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q010",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "The SI unit of luminous intensity is ____",
+    "options": [
+      "Candela",
+      "Watt",
+      "Mole",
+      "Meter"
+    ],
+    "correctAnswer": 0,
+    "explanation": "ALP CBT 2, 02 May 2025 Shift-2 | Slide: Page 3",
+    "slidePage": 3,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Nirman Batch 2026 Part 2",
+      "page": 3
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": true
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q011",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which of the following is NOT a fundamental quantity in the SI system?",
+    "options": [
+      "Force",
+      "Amount of substance",
+      "Time",
+      "Luminous intensity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "ALP CBT-2 06 May 2025 Shift-1 | Slide: Page 4",
+    "slidePage": 4,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Nirman Batch 2026 Part 2",
+      "page": 4
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q012",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "According to the SI system of units, how many fundamental units are used to measure physical quantities?",
+    "options": [
+      "10",
+      "5",
+      "4",
+      "7"
+    ],
+    "correctAnswer": 3,
+    "explanation": "RRB ALP CBT 2, 02 May 2025 Shift-1 | Slide: Page 5",
+    "slidePage": 5,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Nirman Batch 2026 Part 2",
+      "page": 5
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": true
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q013",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "What are the SI units of mass and weight of a body respectively?",
+    "options": [
+      "kg, s",
+      "kg, kg",
+      "gm, N",
+      "kg, N"
+    ],
+    "correctAnswer": 3,
+    "explanation": "RRB Technician Grade III 27-12-2024 (Shift-1) | Slide: Page 7",
+    "slidePage": 7,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Nirman Batch 2026 Part 2",
+      "page": 7
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": true
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q014",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "What is the SI unit of pressure used in measuring gases?",
+    "options": [
+      "Newton",
+      "Joule",
+      "Kelvin",
+      "Pascal"
+    ],
+    "correctAnswer": 3,
+    "explanation": "RRB Group-D, 15/12/2025 (Shift-1) | Slide: Page 8",
+    "slidePage": 8,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Nirman Batch 2026 Part 2",
+      "page": 8
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q015",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "What is the unit of pressure?",
+    "options": [
+      "Angstrom",
+      "Newton/meter",
+      "Newton",
+      "Pascal"
+    ],
+    "correctAnswer": 3,
+    "explanation": "RRB Technician Grade III 24-12-2024 (Shift-1) | Slide: Page 9",
+    "slidePage": 9,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Nirman Batch 2026 Part 2",
+      "page": 9
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": true
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q016",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which of the following statements is correct about the force?",
+    "options": [
+      "Force is a scalar quantity measured in Joule.",
+      "Force is a scalar quantity measured in Newton.",
+      "Force is a vector quantity measured in Joule.",
+      "Force is a vector quantity measured in Newton."
+    ],
+    "correctAnswer": 3,
+    "explanation": "RRB Group-D, 10/12/2025 (Shift-3) | Slide: Page 10",
+    "slidePage": 10,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Nirman Batch 2026 Part 2",
+      "page": 10
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q017",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "What is the SI unit of solid angle?",
+    "options": [
+      "Steradian",
+      "Candela",
+      "Metre",
+      "Radian"
+    ],
+    "correctAnswer": 0,
+    "explanation": "RRB 06 May 2025 Shift-2 | Slide: Page 12",
+    "slidePage": 12,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Nirman Batch 2026 Part 2",
+      "page": 12
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": true
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q018",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "The length of the approximate distance from the earth to the sun is.",
+    "options": [
+      "Light years",
+      "Astronomical unit",
+      "Kelvin",
+      "Joule"
+    ],
+    "correctAnswer": 1,
+    "explanation": "RRB NTPC 16.04.2016 (Shift-III) | Slide: Page 15",
+    "slidePage": 15,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Nirman Batch 2026 Part 2",
+      "page": 15
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": true
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q019",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "What is measured by light year?",
+    "options": [
+      "Energy",
+      "Distance",
+      "Power",
+      "Velocity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "RRB Group-D 03-10-2018 (Shift-II) RRB NTPC 14 March 2021 (Shift-II) | Slide: Page 17",
+    "slidePage": 17,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Nirman Batch 2026 Part 2",
+      "page": 17
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q020",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "'Gallon' is commonly used for:",
+    "options": [
+      "Speed",
+      "A container",
+      "As a measure of volume",
+      "To express containers in terms of barrels"
+    ],
+    "correctAnswer": 2,
+    "explanation": "RRB NTPC 31.03.2016 (Shift-II) | Slide: Page 20",
+    "slidePage": 20,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Nirman Batch 2026 Part 2",
+      "page": 20
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q021",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "One micron = ___________ cm.",
+    "options": [
+      "0.001",
+      "0.0001",
+      "0.01",
+      "0.00001"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide: Page 21",
+    "slidePage": 21,
+    "source": {
+      "file": "Science Magnet · Unit & Measurement-Nirman Batch 2026 Part 2",
+      "page": 21
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q022",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which SI prefix is used to represent a multiplication factor of 10³?",
+    "options": [
+      "Mega",
+      "Kilo",
+      "Deca",
+      "Hecto"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide: Page 3",
+    "slidePage": 3,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 3
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q023",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which SI prefix corresponds to a multiplication factor of 10²?",
+    "options": [
+      "Deca",
+      "Centi",
+      "Hecto",
+      "Kilo"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Slide: Page 4",
+    "slidePage": 4,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 4
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q024",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "1 millimeter is equal to how many meters?",
+    "options": [
+      "10⁻² m",
+      "10⁻³ m",
+      "10⁻⁶ m",
+      "10⁻¹ m"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide: Page 5",
+    "slidePage": 5,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 5
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q025",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "5 microseconds is equal to how many seconds?",
+    "options": [
+      "5 × 10⁻³ s",
+      "5 × 10⁻⁶ s",
+      "5 × 10⁻⁹ s",
+      "5 × 10⁻² s"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide: Page 6 | 5 µs = 5 × 10⁻⁶ s (the slide's working; the tick strays onto C).",
+    "slidePage": 6,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 6
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q026",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which SI prefix corresponds to 10⁻¹²?",
+    "options": [
+      "Nano",
+      "Micro",
+      "Pico",
+      "Femto"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Slide: Page 7",
+    "slidePage": 7,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 7
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q027",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "2.4 × 10⁶ mm is equal to how many meters?",
+    "options": [
+      "2.4 × 10³ m",
+      "2.4 × 10⁶ m",
+      "2.4 × 10² m",
+      "2.4 × 10⁹ m"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Slide: Page 8 | 2.4 × 10⁶ mm × 10⁻³ = 2.4 × 10³ m (the slide's working; the tick strays onto B).",
+    "slidePage": 8,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 8
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q028",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "8 gigameters is equal to how many meters?",
+    "options": [
+      "8 × 10⁶ m",
+      "8 × 10⁹ m",
+      "8 × 10¹² m",
+      "8 × 10³ m"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide: Page 9",
+    "slidePage": 9,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 9
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q029",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "1.2 × 10⁻⁹ m is equal to how many nanometers?",
+    "options": [
+      "1.2 nm",
+      "0.12 nm",
+      "12 nm",
+      "120 nm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Slide: Page 10",
+    "slidePage": 10,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 10
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q030",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "3 × 10⁶ m is equal to how many megameters?",
+    "options": [
+      "3 Mm",
+      "0.3 Mm",
+      "30 Mm",
+      "300 Mm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Slide: Page 11",
+    "slidePage": 11,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 11
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q031",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "4 × 10¹⁵ m is equal to which SI prefix form?",
+    "options": [
+      "4 Tm",
+      "4 Pm",
+      "4 Gm",
+      "4 Em"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide: Page 12",
+    "slidePage": 12,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 12
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q032",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "6 × 10⁹ m is equal to how many megameters?",
+    "options": [
+      "6 × 10³ Mm",
+      "6 × 10⁶ Mm",
+      "6 × 10⁹ Mm",
+      "6 × 10⁻³ Mm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Slide: Page 13 | 6 × 10⁹ m = 6 × 10³ × 10⁶ m = 6 × 10³ Mm (the slide's working; the tick strays onto B).",
+    "slidePage": 13,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 13
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q033",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Odometer is a device used to measure ___________ in vehicles.",
+    "options": [
+      "Direction",
+      "Distance",
+      "Smell",
+      "Speed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "RRB ALP & Tec. (14-08-18 Shift-I) RRB Group-D 22-09-2018 (Shift-I) | Slide: Page 19",
+    "slidePage": 19,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 19
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q034",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "What is measured by hygrometer?",
+    "options": [
+      "Heat",
+      "Humidity",
+      "Force",
+      "Radiation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "RRB NTPC 27.01.2021 (Shift-II) | Slide: Page 20",
+    "slidePage": 20,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 20
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q035",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which of the following instruments is used to measure atmospheric pressure?",
+    "options": [
+      "Odometer",
+      "Thermometer",
+      "Tetrameter",
+      "Barometer"
+    ],
+    "correctAnswer": 3,
+    "explanation": "RRB NTPC (Stage-2) 14/06/2022 (Shift-I) | Slide: Page 21",
+    "slidePage": 21,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 21
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q036",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which instrument is used in submarines to see objects above sea level?",
+    "options": [
+      "Pyrometer",
+      "Epidiascope",
+      "Periscope",
+      "Odometer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "RRB NTPC 10.04.2016 (Shift-III) | Slide: Page 22",
+    "slidePage": 22,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 22
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q037",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which instrument is used to observe the Sun?",
+    "options": [
+      "Stroboscope",
+      "Telescope",
+      "Helioscope",
+      "Sun meter"
+    ],
+    "correctAnswer": 2,
+    "explanation": "RRB NTPC 30.03.2016 (Shift-I) | Slide: Page 24",
+    "slidePage": 24,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 24
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
+  },
+  {
+    "id": "sci_unit_and_measurement_q038",
+    "subject": "General Science",
+    "subSubject": "Physics",
+    "chapter": "Unit & Measurement",
+    "question": "Which of the following is a lie detector machine?",
+    "options": [
+      "Telescope",
+      "Photometer",
+      "Polygraph",
+      "Tachometer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "RRB NTPC 03.03.2021 (Shift-I) | Slide: Page 25",
+    "slidePage": 25,
+    "source": {
+      "file": "Science Magnet · Unit & MeasurementNirman Batch 2026 Part 3",
+      "page": 25
+    },
+    "check": {
+      "text": true,
+      "options": true,
+      "key": null
+    }
   }
 ]
