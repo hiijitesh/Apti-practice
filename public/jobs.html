@@ -8,7 +8,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="style.css?v=3.9.0">
+  <link rel="stylesheet" href="style.css?v=3.9.3">
 </head>
 <body class="bg-zinc-50 text-zinc-900 min-h-screen">
   <header class="bg-white border-b border-zinc-200 sticky top-0 z-30">
@@ -24,6 +24,8 @@
              class="flex-1 min-w-0 basis-60 text-sm px-3 py-2 rounded-lg border border-zinc-200 bg-white focus:outline-none focus:ring-2 focus:ring-indigo-200">
       <p id="status" class="text-xs text-zinc-500 shrink-0">Loading…</p>
     </div>
+    <!-- Phones get cards (no table headers), so sorting lives here -->
+    <div id="mobile-sort" class="sm:hidden flex items-center gap-2 text-xs" role="group" aria-label="Sort alerts"></div>
     <div id="sections" class="space-y-6"></div>
   </main>
 
@@ -51,17 +53,6 @@
       { title: 'Results', types: ['Result', 'Answer Key'], view: true },
     ];
     const CACHE_KEY = 'apti_jobs_cache';
-    // Shown only while the sheet has no rows yet; delete once real alerts flow in.
-    const daysAgo = n => new Date(Date.now() - n * 864e5).toISOString();
-    const SAMPLE = [
-      { type: 'Last Date', company: 'Northern Coalfields Limited', role: 'Assistant Engineer (ECE)', deadline: 'Today', postedAt: daysAgo(0), vacancies: '270', source: 'sample', applyLink: 'https://www.nclcil.in', telegramLink: 'https://t.me/s/telegram' },
-      { type: 'Job Alert', company: 'NTPC Limited', role: 'Engineer Trainee', deadline: '15/12/2026', postedAt: daysAgo(1), vacancies: '120', source: 'sample', applyLink: 'https://careers.ntpc.co.in' },
-      { type: 'Job Alert', company: 'Bharat Electronics Limited', role: 'Probationary Engineer', deadline: '20-Dec', postedAt: daysAgo(2), vacancies: '350', source: 'sample', applyLink: 'https://bel-india.in' },
-      { type: 'Admit Card', company: 'SSC JE 2026', role: 'Junior Engineer (Electrical)', postedAt: daysAgo(1), source: 'sample', applyLink: 'https://ssc.gov.in' },
-      { type: 'Exam Date', company: 'RRB JE CBT-2', role: 'Junior Engineer', deadline: '12/01/2027', postedAt: daysAgo(3), source: 'sample' },
-      { type: 'Result', company: 'NMDC Limited', role: 'Junior Officer Trainee', postedAt: daysAgo(2), source: 'sample', applyLink: 'https://www.nmdc.co.in' },
-      { type: 'Answer Key', company: 'UPSC ESE 2027 Prelims', role: 'Engineering Services', postedAt: daysAgo(4), source: 'sample' },
-    ];
     let jobs = [];
     // Default: newest post first. Clicking "Last date" sorts soonest deadline first (click again to flip).
     let sort = { key: 'posted', dir: -1 };
@@ -189,7 +180,57 @@
       return wrap;
     }
 
+    // Phone layout: one card per alert instead of a 5-column table.
+    const isPhone = () => window.matchMedia('(max-width: 639px)').matches;
+
+    function cards(rows, withView) {
+      const list = el('div', 'space-y-2');
+      if (!rows.length) { list.append(el('p', 'bg-white border border-zinc-200 rounded-xl px-4 py-3 text-sm text-zinc-500', 'Nothing here.')); return list; }
+      rows.forEach(j => {
+        const card = el('article', 'bg-white border border-zinc-200 rounded-xl p-3 space-y-2 active:bg-zinc-50');
+        card.tabIndex = 0;
+        card.onclick = () => openDetail(j);
+        card.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openDetail(j); } };
+        card.append(el('h3', 'text-[15px] font-semibold leading-snug break-words', j.company || 'New Opening'));
+        if (j.role) card.append(el('p', 'text-sm text-zinc-600 break-words -mt-1', j.role));
+        const meta = el('div', 'flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-zinc-500');
+        meta.append(el('span', '', 'Posted ' + fmtDate(j.postedAt)));
+        if (j.deadline) meta.append(el('span', j.type === 'Last Date' ? 'text-red-700 font-semibold' : 'text-zinc-700', 'Last date: ' + j.deadline));
+        if (posts(j)) meta.append(el('span', '', posts(j) + ' posts'));
+        card.append(meta);
+        const actions = el('div', 'flex gap-2 pt-1');
+        if (withView) {
+          const v = el('button', 'flex-1 py-2 rounded-lg border text-sm font-medium btn-secondary', 'View');
+          v.onclick = e => { e.stopPropagation(); openDetail(j); };
+          actions.append(v);
+        }
+        const url = safeUrl(j.applyLink);
+        if (url) {
+          const a = el('a', 'flex-1 py-2 rounded-lg border text-sm font-medium text-center btn-primary', 'Apply');
+          a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+          a.onclick = e => e.stopPropagation();
+          actions.append(a);
+        }
+        if (actions.children.length) card.append(actions);
+        list.append(card);
+      });
+      return list;
+    }
+
+    function renderMobileSort() {
+      const box = document.getElementById('mobile-sort');
+      box.replaceChildren(el('span', 'text-zinc-500', 'Sort:'), ...[['posted', 'Newest'], ['deadline', 'Last date']].map(([key, label]) => {
+        const active = sort.key === key;
+        const b = el('button', 'px-3 py-1.5 rounded-full border font-medium ' + (active ? 'bg-zinc-900 text-white border-zinc-900' : 'bg-white text-zinc-700 border-zinc-200'),
+          label + (active ? (sort.dir > 0 ? ' ↑' : ' ↓') : ''));
+        b.setAttribute('aria-pressed', active);
+        b.onclick = () => setSort(key);
+        return b;
+      }));
+    }
+
     function render() {
+      renderMobileSort();
       const q = document.getElementById('search').value.trim().toLowerCase();
       const shown = jobs.filter(j => !q || [j.company, j.role, j.source, j.type].join(' ').toLowerCase().includes(q));
       document.getElementById('sections').replaceChildren(...SECTIONS.map(s => {
@@ -197,7 +238,7 @@
         const sec = el('section', 'space-y-2');
         const h = el('h2', 'text-sm font-semibold text-zinc-900', s.title);
         h.append(el('span', 'ml-2 text-xs font-normal text-zinc-400', String(rows.length)));
-        sec.append(h, table(sortRows(rows), s.view));
+        sec.append(h, (isPhone() ? cards : table)(sortRows(rows), s.view));
         return sec;
       }));
     }
@@ -214,11 +255,11 @@
         if (data.error) throw new Error(data.error);
         jobs = Array.isArray(data.jobs) ? data.jobs : [];
         try { localStorage.setItem(CACHE_KEY, JSON.stringify(jobs)); } catch (e) {}
-        status.textContent = `Updated ${new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' })}`;
-        if (!jobs.length) { jobs = SAMPLE; status.textContent = 'Sample data — real alerts appear after the bot\'s next post'; }
+        status.textContent = jobs.length
+          ? `Updated ${new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' })}`
+          : 'No alerts yet — the bot has not posted any';
       } catch (e) {
-        status.textContent = jobs.length ? 'Offline — last saved' : 'Could not load — showing sample data';
-        if (!jobs.length) jobs = SAMPLE;
+        status.textContent = jobs.length ? 'Offline — last saved' : 'Could not load alerts — check your connection';
       }
       render();
     }
@@ -227,6 +268,7 @@
     document.getElementById('d-close').onclick = () => dialog.close();
     dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); }); // backdrop click
     document.getElementById('search').addEventListener('input', render);
+    window.matchMedia('(max-width: 639px)').addEventListener('change', render);   // rotate / resize
     load();
   </script>
 </body>
