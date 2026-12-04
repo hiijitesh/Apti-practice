@@ -12,10 +12,11 @@ describe('Physics Reverification & Slide Page Integrity Tests', () => {
     q => q.subSubject === 'Physics' && q.chapter !== 'Top 300 Questions'
   );
 
-  test('Physics chapter counts match reverified totals (445 total across 12 chapters)', () => {
+  test('Physics chapter counts match reverified totals (490 total across 13 chapters)', () => {
     const expectedCounts = {
       'Earth': 10,
       'Electricity': 74,
+      'Force and Laws of Motion': 45,
       'Gravitation': 73,
       'Human Eye': 21,
       'Magnetic Effect of Current': 25,
@@ -28,7 +29,7 @@ describe('Physics Reverification & Slide Page Integrity Tests', () => {
       'Work, Energy and Power': 30
     };
 
-    assert.equal(physicsQuestions.length, 445, 'Total Physics questions must be 445');
+    assert.equal(physicsQuestions.length, 490, 'Total Physics questions must be 490');
 
     const actualCounts = {};
     physicsQuestions.forEach(q => {

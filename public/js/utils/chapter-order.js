@@ -64,7 +64,7 @@
   // Top 300 comes after all three.
   const SCIENCE_CHAPTER_ORDER = [
     'Reflection of Light', 'Refraction', 'Prism', 'Human Eye', 'Electricity', 'Magnetic Effect of Current',
-    'Work, Energy and Power', 'Motion', 'Unit & Measurement', 'Gravitation', 'Sound', 'Earth',
+    'Work, Energy and Power', 'Motion', 'Force and Laws of Motion', 'Unit & Measurement', 'Gravitation', 'Sound', 'Earth',
     'Atom and Molecule', 'Structure of Atom', 'Chemical Reactions and Equations', 'Carbon and its Compounds',
     'Metals and Non-Metals', 'Acids, Bases and Salt', 'Matter', 'Classification of Matter',
     'Cell', 'Tissue', 'Reproduction in Organisms', 'Heredity', 'Botany', 'Environment',

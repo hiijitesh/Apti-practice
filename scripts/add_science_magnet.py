@@ -2,7 +2,7 @@
 """
 Add the Science Magnet questions that were missing from public/data/questions.json:
   Physics/Earth.pdf, Bio/Biology Tests.pdf, Top300 science/300 Questions Part 10-17.pdf,
-  and Unit & Measurement Parts 1-3 (merged into one chapter)
+  Unit & Measurement Parts 1-3 and Force and Laws of Motion Parts 1-3 (each merged into one chapter)
 
 Text comes from scripts/extract_science_magnet.py (English-only, colour-filtered).
 Answers are NOT in the PDFs as text (handwritten ticks), so ANSWERS below was built by
@@ -32,13 +32,15 @@ SOURCES = [  # (folder, file, chapter, id slug, subSubject or None for per-quest
     ("Bio", "Biology Tests", "Biology Tests", "biology_tests", "Biology"),
 ] + [("Top300 science", f"300 Questions {'part' if n == 11 else 'Part'} {n}", "Top 300 Questions", "top300", None)
      for n in range(10, 18)] + [
-    ("", f, "Unit & Measurement", "unit_and_measurement", "Physics")
-    for f in ("Unit & Measurement-Part-1", "Unit & Measurement-Nirman Batch 2026 Part 2",
-              "Unit & MeasurementNirman Batch 2026 Part 3")]
+    # Each merged from its three part PDFs (parts start at pages 1, 24, 50 and 1, 29, 64).
+    ("Physics", "Unit & Measurement", "Unit & Measurement", "unit_and_measurement", "Physics"),
+    ("Physics", "Force and Laws of Motion", "Force and Laws of Motion", "force_and_laws_of_motion", "Physics"),
+]
 
 # Identical to a question already in the bank (same stem; the source PDFs repeat them).
 SKIP = {("Biology Tests", 3), ("Biology Tests", 17), ("Biology Tests", 51), ("Biology Tests", 59),
-        ("300 Questions Part 13", 12), ("300 Questions Part 13", 36)}
+        ("300 Questions Part 13", 12), ("300 Questions Part 13", 36),
+        ("Force and Laws of Motion", 40), ("Force and Laws of Motion", 80)}
 
 # Questions from these files that were already in the bank before this script (moved into other chapters).
 KEEP_EXISTING = {"sci_botany_q007", "sci_cell_q060"}
@@ -273,6 +275,53 @@ D
 C
 C
 C
+B
+D
+C
+A
+D
+B
+C
+D
+C
+D
+B
+B
+D
+C
+C
+C
+D
+B | F = ma, so with the same force a = F/m: the smaller mass gets the greater acceleration.
+A | a = 4/2 = 2 m/s²; v = 10 + 2 × 5 = 20 m/s.
+C | a = 10/2 = 5 m/s²; X = 50 × 5 = 250 N.
+C | a = (7 - 4)/2 = 1.5 m/s²; F = 5 × 1.5 = 7.5 N.
+B
+B
+A | a = (8 - 2)/2 = 3 m/s²; in 4 s: v = 2 + 3 × 4 = 14 m/s.
+B | 180 km/h = 50 m/s; a = -50/5 = -10 m/s²; F = 4200 × (-10) = -42,000 N.
+A
+C | F = 10 × 2.5 = 25 N.
+A | a = (15 - 5)/20 = 0.5 m/s²; F = 10 × 0.5 = 5 N.
+A | F1 = 5 × 10 = 50 N, F2 = 10 × 12 = 120 N, so F2 > F1.
+D | m1 = 2/8 = 1/4 kg, m2 = 2/15 kg; total = 15/60 + 8/60 = 23/60 kg.
+A | a = 4/2 = 2 m/s²; v = 2 + 2 × 2 = 6 m/s.
+C | a = (12 - 8)/4 = 1 m/s²; F = 2 × 1 = 2 N.
+C
+C | a = (9 - 4)/2 = 2.5 m/s²; F = 8 × 2.5 = 20 N.
+A
+B
+C
+A
+A | At rest the push is balanced by static friction; when it starts to slide the force is unbalanced; at constant velocity it is balanced again.
+B | Without friction a = (F1 - F2)/M; with friction a/2 = (F1 - F2 - Ff)/M, so Ff = (F1 - F2)/2.
+B
+A | Recoil v = (0.03 × 150)/2 = 2.25 m/s, opposite to the bullet.
+B | Recoil v = (0.02 × 150)/3 = 1.0 m/s, opposite to the bullet.
+C
+C | 2000 × 10 = (2000 + m) × 8, so m = 500 kg.
+A
+A
 """
 
 # Fixes to the extracted text, by (pdf, page); None keeps the extracted value.
@@ -290,16 +339,26 @@ FIX = {
     ("300 Questions Part 13", 4): {"options": ["300", "450", "600", "900"]},
     ("300 Questions Part 14", 4): {"options": ["Only 1", "None", "Only 2", "Both of 1, 2"]},
     ("300 Questions Part 17", 8): {"options": ["−80 cm", "−20 cm", "+20 cm", "+80 cm"]},
-    ("Unit & Measurement-Part-1", 8): {"exam": "RRB NTPC Stage II 28.04.2016 (Shift-I)"},
-    ("Unit & Measurement-Part-1", 13): {"question": "Which of the following is not a fundamental quantity?", "exam": "Railway ALP/ Tech 2018",
+    ("Force and Laws of Motion", 19): {"options": ["The coin moves because the card pushes it", "The coin remains at rest due to inertia when the card moves away", "The flick applies a force directly to the coin", "The coin and card both move away due to inertia"]},
+    ("Force and Laws of Motion", 32): {"options": ["Both objects will have the same acceleration", "The object with smaller mass will have greater acceleration", "The object with greater mass will have greater acceleration", "Acceleration does not depend on mass"]},
+    ("Force and Laws of Motion", 34): {"options": ["25 N", "100 N", "250 N", "10 N"]},
+    ("Force and Laws of Motion", 59): {"options": ["The rate of change of momentum of an object is independent of the applied unbalanced force.", "Applied force on a body is inversely proportional to the acceleration of the body.", "If an object is in motion, applied force is directly proportional to the acceleration.", "An object at rest will remain at rest when external force is not applied."]},
+    ("Force and Laws of Motion", 60): {"options": ["Unbalanced force", "An equal amount of perpendicular forces on the object in both upward and downward directions", "Balanced force", "Only a single force perpendicular to the object"]},
+    ("Force and Laws of Motion", 61): {"question": "A heavy wooden block is pushed across a rough floor. The applied force is gradually increased. At first, the block does not move. Then, at a certain force, the block just begins to slide. Finally, when the block is sliding, it moves with constant velocity. Which of the following correctly describes the force situation in these three stages?"},
+    ("Force and Laws of Motion", 62): {"options": ["Ff = (F₁ + F₂)/2", "Ff = (F₁ − F₂)/2", "Ff = (F₁ − F₂)", "Ff = 2(F₁ − F₂)"]},
+    ("Force and Laws of Motion", 74): {"options": ["−2.25 m/s", "−1.5 m/s", "−1.25 m/s", "−1.0 m/s"]},
+    ("Force and Laws of Motion", 75): {"options": ["−1.25 m/s", "−1.0 m/s", "−1.5 m/s", "−2.0 m/s"]},
+    ("Force and Laws of Motion", 79): {"options": ["Newton's third law of motion", "Newton's first law of motion", "Newton's second law of motion", "Law of inertia"]},
+    ("Unit & Measurement", 8): {"exam": "RRB NTPC Stage II 28.04.2016 (Shift-I)"},
+    ("Unit & Measurement", 13): {"question": "Which of the following is not a fundamental quantity?", "exam": "Railway ALP/ Tech 2018",
                                          "options": ["Mass", "Temperature", "Speed", "Length"]},
-    ("Unit & Measurement-Part-1", 14): {"question": "Which of the following statements is/are correct?\nI) The mass of an object is the same as its weight.\nII) The mass of an object is not the same as its weight.\nIII) Mass is a scalar quantity, whereas weight is a vector quantity.",
+    ("Unit & Measurement", 14): {"question": "Which of the following statements is/are correct?\nI) The mass of an object is the same as its weight.\nII) The mass of an object is not the same as its weight.\nIII) Mass is a scalar quantity, whereas weight is a vector quantity.",
                                          "options": ["Statements I and III", "Statements III", "Statements I and II", "Statements II and III"]},
-    ("Unit & Measurement-Nirman Batch 2026 Part 2", 5): {"options": ["10", "5", "4", "7"]},
-    ("Unit & Measurement-Nirman Batch 2026 Part 2", 7): {"question": "What are the SI units of mass and weight of a body respectively?", "exam": "RRB Technician Grade III 27-12-2024 (Shift-1)"},
-    ("Unit & Measurement-Nirman Batch 2026 Part 2", 9): {"question": "What is the unit of pressure?", "exam": "RRB Technician Grade III 24-12-2024 (Shift-1)"},
-    ("Unit & Measurement-Nirman Batch 2026 Part 2", 20): {"question": "'Gallon' is commonly used for:", "options": ["Speed", "A container", "As a measure of volume", "To express containers in terms of barrels"]},
-    ("Unit & Measurement-Nirman Batch 2026 Part 2", 21): {"question": "One micron = ___________ cm."},
+    ("Unit & Measurement", 28): {"options": ["10", "5", "4", "7"]},
+    ("Unit & Measurement", 30): {"question": "What are the SI units of mass and weight of a body respectively?", "exam": "RRB Technician Grade III 27-12-2024 (Shift-1)"},
+    ("Unit & Measurement", 32): {"question": "What is the unit of pressure?", "exam": "RRB Technician Grade III 24-12-2024 (Shift-1)"},
+    ("Unit & Measurement", 43): {"question": "'Gallon' is commonly used for:", "options": ["Speed", "A container", "As a measure of volume", "To express containers in terms of barrels"]},
+    ("Unit & Measurement", 44): {"question": "One micron = ___________ cm."},
 }
 # Answers that disagree with the source's own key/tick, or a key that is ambiguous: keep flagged for review.
 REVIEW = {("Biology Tests", 49)}
@@ -317,9 +376,12 @@ def drafts():
 def main():
     rows = [l for l in ANSWERS.strip().split("\n")]
     items = list(drafts())
-    assert len(items) == len(rows) == 228, (len(items), len(rows))
+    assert len(items) == len(rows) == 275, (len(items), len(rows))
     data = json.load(open(QFILE, encoding="utf-8"))
     ours = {f"Science Magnet · {name}" for _, name, *_ in SOURCES}
+    ours |= {f"Science Magnet · {n}" for n in ("Unit & Measurement-Part-1", "Unit & Measurement-Nirman Batch 2026 Part 2",
+                                                "Unit & MeasurementNirman Batch 2026 Part 3", "Force and Laws of Motion Part-1",
+                                                "Force and Laws of Motion Part 2", "Force and Laws of Motion Part 3")}  # pre-merge names
     data = [q for q in data if q.get("source", {}).get("file") not in ours or q["id"] in KEEP_EXISTING]  # idempotent re-run
     bank = {re.sub(r"[^a-z0-9]", "", q["question"].lower())[:80] for q in data}
     added, review, counters = [], [], {}

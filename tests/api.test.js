@@ -24,21 +24,21 @@ describe('API Integration Tests', () => {
     }
   });
 
-  test('GET /api/chapters returns all 55 chapters and 3213 total questions', async () => {
+  test('GET /api/chapters returns all 56 chapters and 3258 total questions', async () => {
     const res = await fetch(`${baseUrl}/api/chapters`);
     assert.equal(res.status, 200);
     const data = await res.json();
 
-    assert.equal(data.totalQuestions, 3213);
-    assert.equal(data.totalChapters, 55);
-    assert.equal(data.chapters.length, 55);
+    assert.equal(data.totalQuestions, 3258);
+    assert.equal(data.totalChapters, 56);
+    assert.equal(data.chapters.length, 56);
 
     const aptiChapters = data.chapters
       .filter(c => (c.subject || '').includes('Aptitude'))
       .map(c => c.name);
     const sciCount = data.chapters.filter(c => (c.subject || '').includes('Science')).length;
     assert.equal(aptiChapters.length, 17);
-    assert.equal(sciCount, 38);
+    assert.equal(sciCount, 39);
     assert.deepEqual(aptiChapters, [
       'Percentage',
       'Ratio & Proportion',
