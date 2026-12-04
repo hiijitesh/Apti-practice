@@ -35403,7 +35403,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Cell",
-    "question": "If a child inherits an Y chromosome from the father, what will be the sex of the child? Previous years Questions",
+    "question": "If a child inherits an Y chromosome from the father, what will be the sex of the child?",
     "options": [
       "Female",
       "Male",
@@ -35428,7 +35428,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Cell",
-    "question": "What are the number of chromosomes in a human male germ cell? Previous years Questions",
+    "question": "What are the number of chromosomes in a human male germ cell?",
     "options": [
       "46 pairs of Chromosomes",
       "23 pairs of Chromosomes",
@@ -36836,14 +36836,14 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Circulatory System",
-    "question": "Match Column A (Organism) with Column B (Number of Heart Chambers):\nColumn A Column B\np. Fish 1. Two PRACTICE QUESTIONS",
+    "question": "Match Column A (Organism) with Column B (Number of Heart Chambers):\nColumn A | Column B\np. Fish 1. Two\nq. Frog 2. Three\nr. Lizard 3. Three\ns. Human 4. Four",
     "options": [
       "p-2, q-3, r-4, s-1",
       "p-3, q-2, r-4, s-1",
       "p-2, q-4, r-3, s-1",
       "p-1, q-3, r-2, s-4"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 3,
     "explanation": "Slide: Page 49",
     "slidePage": 49,
     "source": {
@@ -39846,7 +39846,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Environment",
-    "question": "Which of the following is a natural ecosystem? Previous years Questions",
+    "question": "Which of the following is a natural ecosystem?",
     "options": [
       "Crop field",
       "Aquarium",
@@ -39896,7 +39896,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Environment",
-    "question": "Garden is an ecosystem because: Previous years Questions",
+    "question": "Garden is an ecosystem because:",
     "options": [
       "the living organisms in it interact with each other and are affected by abiotic components",
       "the living organisms in it interact with each other and are not affected by abiotic components",
@@ -40248,7 +40248,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Environment",
-    "question": "Select the INCORRECT pair. Previous years Questions",
+    "question": "Select the INCORRECT pair.",
     "options": [
       "Primary consumer - second trophic level",
       "Autotrophs-first trophic level",
@@ -40776,7 +40776,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Environment",
-    "question": "Why do non-biodegradable wastes cause environmental problems? Previous years Questions",
+    "question": "Why do non-biodegradable wastes cause environmental problems?",
     "options": [
       "They are toxic to plants only.",
       "They remain in the environment for a long time.",
@@ -40801,7 +40801,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Environment",
-    "question": "Select the option that shows all biodegradable substances. Previous years Questions",
+    "question": "Select the option that shows all biodegradable substances.",
     "options": [
       "Eggshells, Tea Leaves, Potato Peelings",
       "Bubble Packs, Vegetable Peelings, Stale Bread",
@@ -41934,7 +41934,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Heredity",
-    "question": "What are the two versions of a gene controlling a trait called? Previous years Questions",
+    "question": "What are the two versions of a gene controlling a trait called?",
     "options": [
       "Proteins",
       "Chromosomes",
@@ -42010,7 +42010,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Heredity",
-    "question": "Mendel studied traits such as flower colour and seed shape in pea plants. These traits are called as: Previous years Questions",
+    "question": "Mendel studied traits such as flower colour and seed shape in pea plants. These traits are called as:",
     "options": [
       "Visible characters",
       "Progeny units",
@@ -42035,7 +42035,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Heredity",
-    "question": "Mendel had selected garden pea for certain favourable reasons. Which of the following is NOT a reason for his choice required for his experiments? Previous years Questions",
+    "question": "Mendel had selected garden pea for certain favourable reasons. Which of the following is NOT a reason for his choice required for his experiments?",
     "options": [
       "They produce many offsprings.",
       "They can be self-pollinated and cross-pollinated.",
@@ -42160,7 +42160,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Heredity",
-    "question": "Suppose a gardener wants to plant pea which should be of the dwarf varieties. What do you suggest for the choice of the parent plant seeds by the gardener? Previous years Questions",
+    "question": "Suppose a gardener wants to plant pea which should be of the dwarf varieties. What do you suggest for the choice of the parent plant seeds by the gardener?",
     "options": [
       "All seeds should be of tall varieties.",
       "All seeds should be of mixed varieties.",
@@ -43893,7 +43893,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "___________ is not a mode of heterotrophic nutrition. Previous years Questions",
+    "question": "___________ is not a mode of heterotrophic nutrition.",
     "options": [
       "Parasitic",
       "Holozoic",
@@ -43918,7 +43918,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "Which one of the following is not an insectivorous plant? Previous years Questions",
+    "question": "Which one of the following is not an insectivorous plant?",
     "options": [
       "Prothallus",
       "Pitcher-plant",
@@ -43968,7 +43968,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "Which of the following is an insectivorous plant? Previous years Questions",
+    "question": "Which of the following is an insectivorous plant?",
     "options": [
       "Mushroom",
       "Cuscuta",
@@ -43994,7 +43994,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "__________ is a parasitic plant. Previous years Questions",
+    "question": "__________ is a parasitic plant.",
     "options": [
       "Orchid",
       "Leach",
@@ -44019,7 +44019,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "Which of the following shows symbiotic relationship? Previous years Questions",
+    "question": "Which of the following shows symbiotic relationship?",
     "options": [
       "Diatom",
       "Anabaena",
@@ -44322,7 +44322,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "Proteins are an integral part of ________. Previous years Questions",
+    "question": "Proteins are an integral part of ________.",
     "options": [
       "Antibodies",
       "Enzymes",
@@ -44347,7 +44347,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "After digestion, protein is converted into: Previous years Questions",
+    "question": "After digestion, protein is converted into:",
     "options": [
       "Small globules",
       "Starch",
@@ -44372,7 +44372,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "Which of the following provides proteins for growth? Previous years Questions",
+    "question": "Which of the following provides proteins for growth?",
     "options": [
       "Leafy vegetables",
       "Pulses",
@@ -44397,7 +44397,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "Which of the following is a milk protein? Previous years Questions",
+    "question": "Which of the following is a milk protein?",
     "options": [
       "Glycine",
       "Galactose",
@@ -44422,7 +44422,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "Which of the following dietary components provides maximum energy per gram in humans? Previous years Questions",
+    "question": "Which of the following dietary components provides maximum energy per gram in humans?",
     "options": [
       "Protein",
       "Roughage",
@@ -44447,7 +44447,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "Lipids are formed by mixing glycerol with ________. Previous years Questions",
+    "question": "Lipids are formed by mixing glycerol with ________.",
     "options": [
       "fatty acid",
       "Peptide",
@@ -44547,7 +44547,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "Scurvy, whose symptoms include bleeding gums, can be prevented by including _______ in the diet. Previous years Questions",
+    "question": "Scurvy, whose symptoms include bleeding gums, can be prevented by including _______ in the diet.",
     "options": [
       "Vitamin-A -A",
       "Cholesterol",
@@ -44597,7 +44597,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "Which vitamin increases the absorption of calcium in the body? Previous years Questions",
+    "question": "Which vitamin increases the absorption of calcium in the body?",
     "options": [
       "A",
       "D",
@@ -44622,7 +44622,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "Fish liver oil is rich in _________. Previous years Questions",
+    "question": "Fish liver oil is rich in _________.",
     "options": [
       "Vitamin-A -A",
       "Both Vitamin A and Vitamin-D A -D",
@@ -44799,7 +44799,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Nutrition",
-    "question": "Which one of the following is not a rich source of calcium? Previous years Questions",
+    "question": "Which one of the following is not a rich source of calcium?",
     "options": [
       "cheese",
       "Collard greens",
@@ -45876,7 +45876,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Reproduction in Organisms",
-    "question": "Which of the following helps a developing embryo to expel waste products in case of humans? Previous years Questions",
+    "question": "Which of the following helps a developing embryo to expel waste products in case of humans?",
     "options": [
       "Placenta",
       "Cervix",
@@ -46226,7 +46226,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Reproduction in Organisms",
-    "question": "Besides being a barrier method of contraception, condoms also serve which of the following purposes? Previous years Questions",
+    "question": "Besides being a barrier method of contraception, condoms also serve which of the following purposes?",
     "options": [
       "Prevent transmission of STDs such as gonorrhoea. (STDs)",
       "Help in the transmission of STDs such as gonorrhoea. (STDs)",
@@ -46979,7 +46979,7 @@
     "subject": "General Science",
     "subSubject": "Biology",
     "chapter": "Reproduction in Organisms",
-    "question": "Seeds that are dispersed by animals often: Previous years Questions",
+    "question": "Seeds that are dispersed by animals often:",
     "options": [
       "have hooks or edible flesh",
       "are very small and light in weight",
@@ -49363,7 +49363,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Acids, Bases and Salt",
-    "question": "Litmus is a natural acid-base indicator obtained from _________. Previous years Questions",
+    "question": "Litmus is a natural acid-base indicator obtained from _________.",
     "options": [
       "Rose petals",
       "Lemon grass",
@@ -49388,7 +49388,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Acids, Bases and Salt",
-    "question": "Red cabbage is a natural indicator which produces different colours when mixed with acid or alkali. Identify the colour changed when it is mixed with an alkaline solution. Previous years Questions",
+    "question": "Red cabbage is a natural indicator which produces different colours when mixed with acid or alkali. Identify the colour changed when it is mixed with an alkaline solution.",
     "options": [
       "Blue-green",
       "Pale-pink",
@@ -49413,7 +49413,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Acids, Bases and Salt",
-    "question": "Which of the following is not an acid-base indicator? Previous years Questions",
+    "question": "Which of the following is not an acid-base indicator?",
     "options": [
       "Phenolphthalein",
       "Starch paper",
@@ -49788,7 +49788,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Acids, Bases and Salt",
-    "question": "Which of the following oxides is amphoteric in nature? Previous years Questions",
+    "question": "Which of the following oxides is amphoteric in nature?",
     "options": [
       "Sodium peroxide",
       "Calcium oxide",
@@ -50364,7 +50364,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Acids, Bases and Salt",
-    "question": "Which of the following statements about the use of washing soda is incorrect? Previous years Questions",
+    "question": "Which of the following statements about the use of washing soda is incorrect?",
     "options": [
       "It is used to remove permanent hardness of water.",
       "It is not used in the paper industry.",
@@ -50516,7 +50516,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Acids, Bases and Salt",
-    "question": "Which of the following is used in the manufacture of calcium sulphate hemihydrate? Previous years Questions",
+    "question": "Which of the following is used in the manufacture of calcium sulphate hemihydrate?",
     "options": [
       "Copper sulphate",
       "Sodium hydrogen carbonate",
@@ -50792,7 +50792,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Atom and Molecule",
-    "question": "Which of the following scientists proposed the 'Law of Constant Proportions'? Previous years Questions",
+    "question": "Which of the following scientists proposed the 'Law of Constant Proportions'?",
     "options": [
       "Ernest Rutherford",
       "Joseph Proust",
@@ -50842,7 +50842,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Atom and Molecule",
-    "question": "Choose the most appropriate radius of hydrogen atom from the given options. Previous years Questions",
+    "question": "Choose the most appropriate radius of hydrogen atom from the given options.",
     "options": [
       "10 −10 m",
       "10 −12 m",
@@ -51546,7 +51546,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Carbon and its Compounds",
-    "question": "Carbon has the unique ability to form bonds with other atoms of carbon, which leads to the formation of larger molecules. This property is called __________. Previous years Questions",
+    "question": "Carbon has the unique ability to form bonds with other atoms of carbon, which leads to the formation of larger molecules. This property is called __________.",
     "options": [
       "Metallic bonding",
       "Cyclisation",
@@ -54456,7 +54456,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Chemical Reactions and Equations",
-    "question": "Which of the following chemical reactions represents displacement reaction? Previous years Questions",
+    "question": "Which of the following chemical reactions represents displacement reaction?",
     "options": [
       "C (s) + O 2 (g) → CO 2 (g)",
       "Zn (s) + CuSO 4 → ZnSO 4 + Cu (s)",
@@ -55339,7 +55339,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Classification of Matter",
-    "question": "Which one of the following is not a property of a solution? Previous years Questions",
+    "question": "Which one of the following is not a property of a solution?",
     "options": [
       "A solution is a homogeneous mixture.",
       "Because of their small size, the particles in a solution do not scatter the beam of light passing through it.",
@@ -56170,7 +56170,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Matter",
-    "question": "Which of the following statements is incorrect? Previous years Questions",
+    "question": "Which of the following statements is incorrect?",
     "options": [
       "Particles of matter are in a stable state.",
       "Particles of matter are very small.",
@@ -56195,7 +56195,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Matter",
-    "question": "Which of the following statements is not true regarding particles of matter? Previous years Questions",
+    "question": "Which of the following statements is not true regarding particles of matter?",
     "options": [
       "There is no space between them.",
       "They are very small.",
@@ -56220,7 +56220,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Matter",
-    "question": "Which of the following is NOT a characteristic of particles of matter? Previous years Questions",
+    "question": "Which of the following is NOT a characteristic of particles of matter?",
     "options": [
       "Particles of matter are static.",
       "Particles of matter have space between them.",
@@ -56295,7 +56295,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Matter",
-    "question": "Which of the following states of matter is/are highly compressible? Previous years Questions",
+    "question": "Which of the following states of matter is/are highly compressible?",
     "options": [
       "Solid state",
       "Both solid state and liquid state",
@@ -57627,7 +57627,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Metals and Non-Metals",
-    "question": "When magnesium is burnt in the presence of air, the product formed is ________. Previous years Questions",
+    "question": "When magnesium is burnt in the presence of air, the product formed is ________.",
     "options": [
       "Magnesium Chloride",
       "Magnesium Sulphate",
@@ -57703,7 +57703,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Metals and Non-Metals",
-    "question": "Which of the following oxides is amphoteric in nature? Previous years Questions",
+    "question": "Which of the following oxides is amphoteric in nature?",
     "options": [
       "Sodium peroxide",
       "Calcium oxide",
@@ -57954,7 +57954,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Metals and Non-Metals",
-    "question": "Which of the following metals does not react with cold or hot water? Previous years Questions",
+    "question": "Which of the following metals does not react with cold or hot water?",
     "options": [
       "Sodium",
       "Potassium",
@@ -57979,7 +57979,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Metals and Non-Metals",
-    "question": "Which of the following metals reacts with vapour to form metal oxide and hydrogen? Previous years Questions",
+    "question": "Which of the following metals reacts with vapour to form metal oxide and hydrogen?",
     "options": [
       "Aluminium",
       "Copper",
@@ -58004,7 +58004,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Metals and Non-Metals",
-    "question": "Which of the following metals can easily react with water? Previous years Questions",
+    "question": "Which of the following metals can easily react with water?",
     "options": [
       "Aluminium",
       "Lead",
@@ -58230,7 +58230,7 @@
     "subject": "General Science",
     "subSubject": "Chemistry",
     "chapter": "Metals and Non-Metals",
-    "question": "Which of the following statements is incorrect? Previous years Questions",
+    "question": "Which of the following statements is incorrect?",
     "options": [
       "Potassium is more reactive than gold.",
       "Silver is less reactive than sodium.",
@@ -61868,7 +61868,7 @@
     "subject": "General Science",
     "subSubject": "Physics",
     "chapter": "Electricity",
-    "question": "Calculate the total current in the circuit given below: Previous years Questions",
+    "question": "Calculate the total current in the circuit given below:",
     "diagram": "data/diagrams/Physics_ELECTRICITY_Q38.png",
     "options": [
       "4 A",

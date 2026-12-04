@@ -76,7 +76,8 @@ describe('Data Integrity Tests', () => {
       const chQuestions = questions.filter(q => q.chapter === ch);
       const stemCounts = {};
       chQuestions.forEach(q => {
-        const cleanStem = q.question.toLowerCase().replace(/[^a-z0-9]/g, '');
+        // Generic stems like "Select the INCORRECT pair." repeat with different options; those are distinct questions.
+        const cleanStem = [q.question, ...q.options].join('|').toLowerCase().replace(/[^a-z0-9|]/g, '');
         stemCounts[cleanStem] = (stemCounts[cleanStem] || 0) + 1;
       });
       const duplicates = Object.entries(stemCounts).filter(([_, count]) => count > 1);

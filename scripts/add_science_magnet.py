@@ -333,15 +333,11 @@ FIX = {
     ("Biology Tests", 40): {"options": ["Cylindrical, branched and multinucleate", "Spindle-shaped, unbranched and multinucleate", "Spindle-shaped, unbranched and uninucleate", "Cylindrical, unbranched and multinucleate"]},
     ("Biology Tests", 44): {"question": "Which combination correctly matches organism → mode of nutrition?\nOrganism | Mode of Nutrition\np. Lichen 1. Holozoic\nq. Amoeba 2. Parasitic\nr. Cuscuta 3. Saprotrophic\ns. Mushroom 4. Symbiotic"},
     ("Biology Tests", 45): {"question": "The cork has a chemical called:"},
-    ("Biology Tests", 47): {"options": ["1", "3", "2", "4"]},
     ("Biology Tests", 49): {"question": "Match the organism with the main products of respiration.\nColumn I (Organism) | Column II (Product of Respiration)\np. Humans 1. Carbon dioxide + Water + Energy\nq. Yeast 2. Alcohol + CO₂ + Energy\nr. Muscle cells during heavy exercise 3. Lactic acid + Energy\ns. Plants in anaerobic condition 4. Ethanol + CO₂ + Energy"},
     ("Biology Tests", 58): {"options": ["Adrenal gland", "Pituitary gland", "Thyroid gland", "Salivary gland"]},
-    ("300 Questions Part 13", 4): {"options": ["300", "450", "600", "900"]},
+    ("300 Questions Part 10", 19): {"question": "Match List I with List II:\nList I (bacteria) | List II (function)\n(a) Rhizobium (i) Converts nitrite into nitrate\n(b) Azotobacter (ii) Fixes N₂ in root nodules of legumes\n(c) Nitrosomonas (iii) Converts ammonia into nitrite\n(d) Nitrobacter (iv) Fixes N₂ as a soil bacterium\nSelect the correct answer:"},  # slide typo "fucntion"
     ("300 Questions Part 14", 4): {"options": ["Only 1", "None", "Only 2", "Both of 1, 2"]},
     ("300 Questions Part 17", 8): {"options": ["−80 cm", "−20 cm", "+20 cm", "+80 cm"]},
-    ("Force and Laws of Motion", 19): {"options": ["The coin moves because the card pushes it", "The coin remains at rest due to inertia when the card moves away", "The flick applies a force directly to the coin", "The coin and card both move away due to inertia"]},
-    ("Force and Laws of Motion", 32): {"options": ["Both objects will have the same acceleration", "The object with smaller mass will have greater acceleration", "The object with greater mass will have greater acceleration", "Acceleration does not depend on mass"]},
-    ("Force and Laws of Motion", 34): {"options": ["25 N", "100 N", "250 N", "10 N"]},
     ("Force and Laws of Motion", 59): {"options": ["The rate of change of momentum of an object is independent of the applied unbalanced force.", "Applied force on a body is inversely proportional to the acceleration of the body.", "If an object is in motion, applied force is directly proportional to the acceleration.", "An object at rest will remain at rest when external force is not applied."]},
     ("Force and Laws of Motion", 60): {"options": ["Unbalanced force", "An equal amount of perpendicular forces on the object in both upward and downward directions", "Balanced force", "Only a single force perpendicular to the object"]},
     ("Force and Laws of Motion", 61): {"question": "A heavy wooden block is pushed across a rough floor. The applied force is gradually increased. At first, the block does not move. Then, at a certain force, the block just begins to slide. Finally, when the block is sliding, it moves with constant velocity. Which of the following correctly describes the force situation in these three stages?"},
@@ -352,13 +348,10 @@ FIX = {
     ("Unit & Measurement", 8): {"exam": "RRB NTPC Stage II 28.04.2016 (Shift-I)"},
     ("Unit & Measurement", 13): {"question": "Which of the following is not a fundamental quantity?", "exam": "Railway ALP/ Tech 2018",
                                          "options": ["Mass", "Temperature", "Speed", "Length"]},
-    ("Unit & Measurement", 14): {"question": "Which of the following statements is/are correct?\nI) The mass of an object is the same as its weight.\nII) The mass of an object is not the same as its weight.\nIII) Mass is a scalar quantity, whereas weight is a vector quantity.",
-                                         "options": ["Statements I and III", "Statements III", "Statements I and II", "Statements II and III"]},
-    ("Unit & Measurement", 28): {"options": ["10", "5", "4", "7"]},
+    ("Unit & Measurement", 14): {"question": "Which of the following statements is/are correct?\nI) The mass of an object is the same as its weight.\nII) The mass of an object is not the same as its weight.\nIII) Mass is a scalar quantity, whereas weight is a vector quantity."},
     ("Unit & Measurement", 30): {"question": "What are the SI units of mass and weight of a body respectively?", "exam": "RRB Technician Grade III 27-12-2024 (Shift-1)"},
     ("Unit & Measurement", 32): {"question": "What is the unit of pressure?", "exam": "RRB Technician Grade III 24-12-2024 (Shift-1)"},
     ("Unit & Measurement", 43): {"question": "'Gallon' is commonly used for:", "options": ["Speed", "A container", "As a measure of volume", "To express containers in terms of barrels"]},
-    ("Unit & Measurement", 44): {"question": "One micron = ___________ cm."},
 }
 # Answers that disagree with the source's own key/tick, or a key that is ambiguous: keep flagged for review.
 REVIEW = {("Biology Tests", 49)}

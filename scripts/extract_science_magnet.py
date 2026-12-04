@@ -18,8 +18,11 @@ DEVA = re.compile(r"[ऀ-ॿ]")
 LABEL = re.compile(r"^\(?([A-D])[.)]?$")
 EXAM = re.compile(r"^(RRB|ALP)\b.*(20\d\d|Shift)", re.I)
 NOISE = re.compile(
-    r"^(Previous Years? Questions?|Expected Questions|Biology Live Test|Group D \| ALP|TECHNICIAN & JE|"
-    r"SCIENCE TOP 300.*|RRB .*|\d{1,3})$", re.I)
+    r"^(Previous Years? Questions?|Expected Questions|Practice Questions?|Science Exam Review|Biology Live Test|"
+    r"Group D \| ALP|TECHNICIAN & JE|SCIENCE TOP 300.*|RRB .*)$", re.I)
+# Slide numbers / question badges. A bare number is only noise outside an option row: "10" next to label B is an option.
+PAGE_NUM = re.compile(r"^\d{1,3}$")
+FOOTER = re.compile(r"TELEGRAM|COURSE ENQUIRY|NIRMAN BATCH|General Science|Science Foundation|Course 20\d\d|Live\s*\+\s*VOD|Contact-?\s*\d|Helpline|INSTALL SCIENCE MAGNET", re.I)
 
 
 def hindi_rects(page):
@@ -51,9 +54,18 @@ def lines(page):
         ws.sort(key=lambda w: w[0])
         keep = []
         for w in ws:
-            if DEVA.search(w[4]):
+            m = DEVA.search(w[4])
+            if m:
+                # "Plasma/प्लाज्मा" is one word: keep the English half
+                head = w[4][:m.start()].rstrip("/ (")
+                if head:
+                    keep.append((*w[:4], head, *w[5:]))
                 break
             keep.append(w)
+        # "ohm/ ओम" or "metre / मीटर": the slash only joined English to its Hindi translation
+        while keep and keep[-1][4].endswith("/"):
+            t = keep[-1][4].rstrip("/").strip()
+            keep[-1:] = [(*keep[-1][:4], t, *keep[-1][5:])] if t else []
         if keep:
             res.append((min(w[1] for w in keep), keep[0][0], max(w[2] for w in keep), keep))
     return sorted(res, key=lambda r: (round(r[0] / 4), r[1]))
@@ -70,17 +82,17 @@ def labels(page):
         # a label sits alone on its text line ("A scientist..." is a stem word, not a label)
         if m and w[1] > 90 and per_line[(w[5], w[6])] == 1:
             found.setdefault(m.group(1), []).append(w)
-    if len(found) < 4:  # fallback: labels share a line with other words
-        found = {}
-        for w in words:
-            m = LABEL.match(w[4])
-            if m and w[1] > 90:
-                found.setdefault(m.group(1), []).append(w)
-    if len(found) < 4:
-        return None
-    pick = {}
-    for k, ws in found.items():
-        pick[k] = min(ws, key=lambda w: (w[0], w[1]))
+    pick = {k: min(ws, key=lambda w: (w[0], w[1])) for k, ws in found.items()}
+    # Fallback, per missing letter only: a label that shares its text line with other words
+    # ("Hydroponics D."). Take the candidate lined up with the labels already found.
+    for k in "ABCD":
+        if k in pick:
+            continue
+        cands = [w for w in words if w[1] > 90 and (m := LABEL.match(w[4])) and m.group(1) == k]
+        if not cands:
+            return None
+        xs = [v[0] for v in pick.values()]
+        pick[k] = min(cands, key=lambda w: (min((abs(w[0] - x) for x in xs), default=0), w[0], w[1]))
     return pick
 
 
@@ -91,7 +103,12 @@ def parse(page):
     yc = lambda w: (w[1] + w[3]) / 2
     top = min(w[1] for w in lab.values()) + 2  # option text can sit up to ~half a line above its label
     H = page.rect.height
-    body = [ln for ln in lines(page) if ln[0] < H * 0.9]
+    lab_h = max(w[3] - w[1] for w in lab.values())
+    lab_x = min(w[0] for w in lab.values())
+    # Footer band: an option D can sit at the very bottom of a 960x540 slide, so a line there is
+    # kept when it starts right of the labels and is not footer text.
+    body = [ln for ln in lines(page)
+            if ln[0] < H * 0.9 or (ln[1] >= lab_x - 5 and not FOOTER.search(" ".join(w[4] for w in ln[3])))]
     stem_parts, opts, exam = [], {k: [] for k in "ABCD"}, ""
     for y, x0, x1, ws in body:
         y1 = max(w[3] for w in ws)
@@ -103,7 +120,7 @@ def parse(page):
             exam = (exam + " " + text).strip()
             continue
         if y1 <= top:
-            if not NOISE.match(text) and y > 40:
+            if not NOISE.match(text) and not PAGE_NUM.match(text) and y > 40:
                 stem_parts.append((y, ws[0][0], text))
             continue
         # option: nearest label to the left whose row band contains this line
@@ -114,6 +131,14 @@ def parse(page):
                 d = abs((y + y1) / 2 - yc(v)) * 3 + (cx - v[0]) * 0.3
                 if best is None or d < best[0]:
                     best = (d, k)
+        if PAGE_NUM.match(text):
+            # bare number: an option only when it sits on its label's row, else a slide number
+            v = lab[best[1]] if best else None
+            if v and abs((y + y1) / 2 - yc(v)) <= lab_h and cx - v[2] < 250:
+                opts[best[1]].append(text)
+            continue
+        if FOOTER.search(text):
+            continue
         if best and not NOISE.match(text):
             opts[best[1]].append(text)
         elif not NOISE.match(text):
