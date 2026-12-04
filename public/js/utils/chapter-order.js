@@ -1,4 +1,4 @@
-// public/js/utils/chapter-order.js - Canonical chapter ordering for Dixit Sir & RK Ranjan Aptitude
+// public/js/utils/chapter-order.js - Canonical chapter ordering for Dixit Sir & RK Ranjan Aptitude and Science Magnet
 (function(root, factory) {
   const api = factory();
   if (typeof module === 'object' && module.exports) {
@@ -60,6 +60,19 @@
     ...RK_EXTRA_CHAPTER_ORDER
   ];
 
+  // Science Magnet: Physics, then Chemistry, then Biology, each in the order of the teacher's
+  // merged PDFs (AScience_Magnet/ALL/*.pdf table of contents). Top 300 comes after all three.
+  const SCIENCE_CHAPTER_ORDER = [
+    'Reflection of Light', 'Refraction', 'Prism', 'Human Eye', 'Sound', 'Motion',
+    'Work, Energy and Power', 'Gravitation', 'Electricity', 'Magnetic Effect of Current', 'Earth',
+    'Matter', 'Classification of Matter', 'Chemical Reactions and Equations', 'Acids, Bases and Salt',
+    'Metals and Non-Metals', 'Carbon and its Compounds', 'Atom and Molecule', 'Structure of Atom',
+    'Cell', 'Tissue', 'Nutrition', 'Digestive System', 'Blood', 'Circulatory System', 'Respiratory System',
+    'Excretory System', 'Nervous System', 'Endocrine System', 'Reproduction in Organisms', 'Heredity',
+    'Botany', 'Classification of Organisms', 'Improvement in Food Resources', 'Environment', 'Biology Tests',
+    'Top 300 Questions'
+  ];
+
   function normalizeChapterKey(name) {
     return String(name || '')
       .toLowerCase()
@@ -74,6 +87,7 @@
 
   const DIXIT_ORDER_MAP = buildOrderMap(DIXIT_CHAPTER_ORDER);
   const RK_ORDER_MAP = buildOrderMap(RK_CHAPTER_ORDER);
+  const SCIENCE_ORDER_MAP = buildOrderMap(SCIENCE_CHAPTER_ORDER);
 
   function getOrderIndex(orderMap, name) {
     const idx = orderMap.get(normalizeChapterKey(name));
@@ -122,6 +136,10 @@
       return compareWithOrderMap(RK_ORDER_MAP, a, b);
     }
 
+    if (subjA === 'General Science') {
+      return compareWithOrderMap(SCIENCE_ORDER_MAP, a, b);
+    }
+
     return (a.name || '').localeCompare(b.name || '');
   }
 
@@ -132,6 +150,7 @@
   return {
     DIXIT_CHAPTER_ORDER,
     RK_CHAPTER_ORDER,
+    SCIENCE_CHAPTER_ORDER,
     normalizeChapterKey,
     getDixitOrderIndex,
     getRkOrderIndex,

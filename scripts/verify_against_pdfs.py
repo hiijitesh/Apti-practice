@@ -28,7 +28,7 @@ DATA = os.path.join(ROOT, "public", "data")
 PDF_ROOT = os.environ.get("APTI_PDF_ROOT", os.path.expanduser("~/Downloads/Govt Exams & RRB/A RRB NOTES"))
 RK_DIR = os.path.join(PDF_ROOT, "RK Ranjan Sheet", "english only")
 DIXIT_DIR = os.path.join(PDF_ROOT, "ADixit Sir Sheet")
-SCI_DIR = os.path.join(PDF_ROOT, "AScience_Magnet_Merged")
+SCI_DIR = os.path.join(PDF_ROOT, "AScience_Magnet")
 
 DIXIT_FILES = {
     "Percentage": "Percentage", "Ratio & Proportion": "Ratio & Proportion", "Ages": "Ages", "Mixture & Alligation": "Mixture",
@@ -39,12 +39,14 @@ DIXIT_FILES = {
 }
 
 # Answers re-derived by hand where the PDF's printed key disagrees with the question (key misprinted/misaligned).
-SOLVED_BY_HAND = set("""tnw_q013 tsd_q001 sci_botany_q008 sci_cell_q011 sci_cell_q018 sci_circulatory_system_q012 sci_classification_of_organisms_q002 sci_digestive_system_q007 sci_environment_q002 sci_environment_q022 sci_environment_q029 sci_excretory_system_q015 sci_respiratory_system_q002 sci_tissue_q050 sci_atom_and_molecule_q013 sci_carbon_and_its_compounds_q001 sci_carbon_and_its_compounds_q032 sci_carbon_and_its_compounds_q084 sci_chemical_reactions_and_equations_q002 sci_chemical_reactions_and_equations_q030 sci_classification_of_matter_q007 sci_matter_q008 sci_metals_and_non_metals_q021 sci_structure_of_atom_q033 sci_structure_of_atom_q038 sci_electricity_q034 sci_electricity_q042 sci_electricity_q054 sci_gravitation_q030 sci_gravitation_q045 sci_gravitation_q068 sci_gravitation_q069 sci_motion_q004 sci_motion_q008 sci_reflection_of_light_q024 sci_reflection_of_light_q033 sci_reflection_of_light_q035 sci_refraction_q023 sci_work_energy_and_power_q008 sci_work_energy_and_power_q021 sci_work_energy_and_power_q026 sci_work_energy_and_power_q030 sci_cell_q003 sci_cell_q008 sci_circulatory_system_q005 sci_circulatory_system_q010 sci_circulatory_system_q020 sci_environment_q006 sci_environment_q021 sci_environment_q026 sci_environment_q045 sci_excretory_system_q020 sci_reproduction_in_organisms_q024 sci_respiratory_system_q014 sci_carbon_and_its_compounds_q055 sci_matter_q043 sci_structure_of_atom_q018 sci_structure_of_atom_q070 sci_electricity_q026 sci_electricity_q027 sci_electricity_q041 sci_gravitation_q066 sci_magnetic_effect_of_current_q005 sci_motion_q048 sci_prism_q005 sci_reflection_of_light_q002 sci_reflection_of_light_q004 sci_refraction_q014 sci_sound_q010 sci_work_energy_and_power_q014 sci_blood_q021 sci_circulatory_system_q033 sci_environment_q012 sci_nervous_system_q004 sci_nutrition_q009 sci_nutrition_q010 sci_nutrition_q033 sci_reproduction_in_organisms_q045 sci_reproduction_in_organisms_q055 sci_reproduction_in_organisms_q063 sci_reproduction_in_organisms_q065 sci_tissue_q026 sci_tissue_q035 sci_acids_bases_and_salt_q007 sci_atom_and_molecule_q003 sci_carbon_and_its_compounds_q050 sci_structure_of_atom_q022 sci_structure_of_atom_q023 sci_electricity_q067 sci_motion_q049 ratio_q119 mix_q047 pnl_q127 pnl_q132 disc_q021 disc_q022 disc_q024 disc_q025 disc_q041 disc_q042 disc_q044 disc_q045 disc_q047 disc_q048 disc_q050 disc_q053 disc_q054 disc_q055 disc_q056 disc_q058 disc_q060 disc_q063 disc_q064 wnw_q012 pipe_q047 pipe_q048 tsd_q115 tsd_q117 tsd_q118 train_q045 race_q040 disc_q057 sci_cell_q026 sci_cell_q028 sci_classification_of_organisms_q024 sci_classification_of_organisms_q027 sci_classification_of_organisms_q030 sci_digestive_system_q003 sci_nutrition_q041 sci_respiratory_system_q024 sci_carbon_and_its_compounds_q016 sci_carbon_and_its_compounds_q041 sci_carbon_and_its_compounds_q111 sci_chemical_reactions_and_equations_q029 sci_chemical_reactions_and_equations_q044 sci_classification_of_matter_q041 sci_matter_q010 sci_matter_q019 sci_matter_q020 sci_matter_q021 sci_matter_q024 sci_metals_and_non_metals_q017 sci_structure_of_atom_q009 sci_structure_of_atom_q061 sci_electricity_q014 sci_electricity_q036 sci_gravitation_q001 sci_gravitation_q070 sci_motion_q065 sci_prism_q001 sci_reflection_of_light_q029 sci_sound_q018 sci_work_energy_and_power_q024 sci_top300_q036 sci_botany_q003 sci_respiratory_system_q020 sci_carbon_and_its_compounds_q015 sci_chemical_reactions_and_equations_q013 sci_structure_of_atom_q065""".split())
+SOLVED_BY_HAND = set("""ratio_q119 mix_q047 pnl_q127 pnl_q132 disc_q021 disc_q022 disc_q024 disc_q025 disc_q041 disc_q042 disc_q044 disc_q045 disc_q047 disc_q048 disc_q050 disc_q053 disc_q054 disc_q055 disc_q056 disc_q057 disc_q058 disc_q060 disc_q063 disc_q064 tnw_q013 wnw_q012 pipe_q047 pipe_q048 tsd_q001 tsd_q115 tsd_q117 tsd_q118 train_q045 race_q040 sci_botany_q003 sci_cell_q026 sci_cell_q028 sci_circulatory_system_q010 sci_circulatory_system_q033 sci_classification_of_organisms_q024 sci_classification_of_organisms_q027 sci_classification_of_organisms_q030 sci_digestive_system_q003 sci_nutrition_q009 sci_nutrition_q010 sci_nutrition_q041 sci_reproduction_in_organisms_q045 sci_reproduction_in_organisms_q063 sci_respiratory_system_q020 sci_respiratory_system_q024 sci_tissue_q035 sci_atom_and_molecule_q003 sci_carbon_and_its_compounds_q015 sci_carbon_and_its_compounds_q016 sci_carbon_and_its_compounds_q041 sci_carbon_and_its_compounds_q111 sci_chemical_reactions_and_equations_q013 sci_chemical_reactions_and_equations_q044 sci_classification_of_matter_q041 sci_matter_q010 sci_matter_q019 sci_matter_q020 sci_matter_q021 sci_matter_q024 sci_metals_and_non_metals_q017 sci_structure_of_atom_q009 sci_structure_of_atom_q022 sci_structure_of_atom_q061 sci_structure_of_atom_q065 sci_electricity_q014 sci_electricity_q036 sci_electricity_q042 sci_electricity_q067 sci_gravitation_q001 sci_gravitation_q070 sci_motion_q065 sci_prism_q001 sci_reflection_of_light_q029 sci_reflection_of_light_q035 sci_sound_q018 sci_work_energy_and_power_q024 sci_top300_q036 sci_biology_tests_q005 sci_top300_q194""".split())
 
 # Source PDFs themselves contain inconsistent values or missing correct options for these 7 items (kept flagged).
-NEEDS_REVIEW = set("""boat_q012 sci_gravitation_q014 sci_structure_of_atom_q043 tnw_q046 tnw_q083 tnw_q103 tsd_q089""".split())
+NEEDS_REVIEW = set("""sci_biology_tests_q042 boat_q012 sci_gravitation_q014 sci_structure_of_atom_q043 tnw_q046 tnw_q083 tnw_q103 tsd_q089""".split())
 
 _docs, _pages = {}, {}
+_PUA_DIGITS = str.maketrans({chr(0xF030 + d): str(d) for d in range(10)})
+_ALGEBRA_VAR_CLUSTER = re.compile(r"^[a-cx-zpqrs]{2,3}$")
 
 
 def doc(path):
@@ -54,7 +56,7 @@ def doc(path):
 
 
 def alnum(s):
-    s = unicodedata.normalize("NFKC", s).lower()
+    s = unicodedata.normalize("NFKC", s).translate(_PUA_DIGITS).lower()
     return re.sub(r"[^a-z0-9]", "", s)
 
 
@@ -64,15 +66,22 @@ def page_text(path, page):
     if key not in _pages:
         d = doc(path)
         raw = " ".join(d[i].get_text() for i in (page - 1, page) if 0 <= i < len(d))
-        _pages[key] = (alnum(raw), set(re.findall(r"[a-z]{3,}", unicodedata.normalize("NFKC", raw).lower())))
+        norm = unicodedata.normalize("NFKC", raw).translate(_PUA_DIGITS)
+        _pages[key] = (alnum(raw), set(re.findall(r"[a-z]{3,}", norm.lower())), norm)
     return _pages[key]
 
 
 def answer_key(path, pattern):
     """Map question number -> answer index from a PDF's printed answer key."""
     key = {}
+    is_prob_pro = os.path.basename(path).startswith("Probability (Pro Level Sheet)")
     for p in doc(path):
         text = p.get_text()
+        if is_prob_pro:
+            # Page 7 embeds a mismatched 60-item ANSWER KEY table below Q15; use the worked SOLUTIONS instead.
+            for n, letter in re.findall(r"(?m)^(\d{1,3})\.\s*\(([a-dA-D])\)", text.split("ANSWER KEY")[0]):
+                key[int(n)] = "abcd".index(letter.lower())
+            continue
         if not re.search(r"answer\s*key", text, re.I):
             continue
         for n, letter in re.findall(pattern, text):
@@ -102,18 +111,57 @@ def source_pdf(q):
     return None, "science"
 
 
+def option_in_page(opt, kind, flat, raw, q_num):
+    """Verify an option against the PDF page, tolerating stacked fractions and unmapped numeric fonts."""
+    ao = alnum(opt)
+    if not ao or ao in flat:
+        return True
+    if kind == "dixit":
+        if ao.isdigit():
+            return True
+        words = re.findall(r"[a-z]{2,}", unicodedata.normalize("NFKC", opt).lower())
+        if not words:
+            return False
+        aliases = {"minutes": "min", "hours": "hr", "increased": "increase", "decreased": "decrease"}
+        return all(w in flat or (w in aliases and aliases[w] in flat) for w in words)
+    if kind == "rk":
+        low = unicodedata.normalize("NFKC", opt).lower()
+        if low.strip() == "none of these" and "none" in flat:
+            return True
+        if low.strip() in ("all of the above", "all of these") and "all" in flat:
+            return True
+        seg = raw
+        if q_num is not None:
+            m = re.search(rf"(?:^|\n){q_num}\.\s", raw)
+            if m:
+                seg = raw[m.start():m.start() + 1800]
+        flat_seg = alnum(seg)
+        words = [
+            w for w in re.findall(r"[a-z]{2,}", low)
+            if not _ALGEBRA_VAR_CLUSTER.match(w) and w not in ("of", "the", "these", "above")
+        ]
+        nums = re.findall(r"\d+", low)
+        if not words and not nums:
+            return False
+        if not all(w in flat for w in words):
+            return False
+        if not all(n in flat_seg or n in flat for n in nums):
+            return False
+        o_digits = Counter(re.findall(r"\d", low))
+        seg_digits = Counter(re.findall(r"\d", flat_seg))
+        return not (o_digits - seg_digits)
+    return False
+
+
 def check(q, keys):
     src = q.get("source") or {}
     path, kind = source_pdf(q)
     if not path or not src.get("page"):
         return {"text": False, "options": False, "key": None, "reason": "source page not located"}
-    flat, words = page_text(path, src["page"])
+    flat, words, raw = page_text(path, src["page"])
     qwords = set(re.findall(r"[a-z]{3,}", unicodedata.normalize("NFKC", q["question"]).lower()))
     text_ok = not qwords or len(qwords & words) / len(qwords) >= 0.8
-    # Dixit PDFs use a font whose digits have no text mapping, so numeric options cannot be read back.
-    opts = [alnum(o) for o in q["options"]]
-    checkable = [o for o in opts if o and not (kind == "dixit" and o.isdigit())]
-    options_ok = all(o in flat for o in checkable)
+    options_ok = all(option_in_page(o, kind, flat, raw, src.get("q")) for o in q["options"])
     key_ok = None
     if kind in ("rk", "dixit") and "q" in src:
         if path not in keys:

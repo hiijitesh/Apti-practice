@@ -207,14 +207,17 @@ describe('Dixit Sir Quantitative Aptitude Verification & Integrity Tests', () =>
       .map(c => c.name);
     assert.deepEqual(repoDixitNames, expectedDixitOrder);
 
-    // General Science remains alphabetical
+    // General Science follows Physics -> Chemistry -> Biology in the Science Magnet syllabus order, Top 300 last
     const repoScienceNames = repoChapters
       .filter(c => c.subject === 'General Science')
       .map(c => c.name);
     assert.deepEqual(
       repoScienceNames,
-      [...repoScienceNames].sort((a, b) => a.localeCompare(b))
+      ChapterOrder.SCIENCE_CHAPTER_ORDER.filter(name => repoScienceNames.includes(name))
     );
+    assert.equal(repoScienceNames.length, ChapterOrder.SCIENCE_CHAPTER_ORDER.length, 'every science chapter has a fixed position');
+    assert.deepEqual(repoScienceNames.slice(0, 2), ['Reflection of Light', 'Refraction']);
+    assert.equal(repoScienceNames[repoScienceNames.length - 1], 'Top 300 Questions');
 
     // 2. Browser UMD global initialization without CommonJS module
     const orderScript = fs.readFileSync(

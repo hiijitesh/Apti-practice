@@ -108,7 +108,7 @@ class AptiPrepApp {
 
     // Subject Filters
     this.currentSubjectFilter = 'all'; // 'all' | 'aptitude' | 'science' | 'rk_ranjan' | 'top300'
-    this.currentSubSubjectFilter = 'all'; // 'all' | 'Biology' | 'Chemistry' | 'Physics'
+    this.currentSubSubjectFilter = 'all'; // 'all' | 'Physics' | 'Chemistry' | 'Biology'
     this.currentRkTier = 'all'; // 'all' | 'pro' | 'classroom'
 
     // Fullscreen & Auto-Pause State
@@ -2066,9 +2066,9 @@ class AptiPrepApp {
     if (this.modalSubject === 'science') {
       const subTabs = {
         'all': document.getElementById('modal-subtab-all'),
-        'Biology': document.getElementById('modal-subtab-bio'),
+        'Physics': document.getElementById('modal-subtab-phys'),
         'Chemistry': document.getElementById('modal-subtab-chem'),
-        'Physics': document.getElementById('modal-subtab-phys')
+        'Biology': document.getElementById('modal-subtab-bio')
       };
       Object.keys(subTabs).forEach(k => {
         const btn = subTabs[k];
@@ -2490,9 +2490,9 @@ class AptiPrepApp {
 
     const subBtns = {
       'all': document.getElementById('subfilter-btn-all'),
-      'Biology': document.getElementById('subfilter-btn-biology'),
+      'Physics': document.getElementById('subfilter-btn-physics'),
       'Chemistry': document.getElementById('subfilter-btn-chemistry'),
-      'Physics': document.getElementById('subfilter-btn-physics')
+      'Biology': document.getElementById('subfilter-btn-biology')
     };
 
     Object.keys(subBtns).forEach(key => {
@@ -2919,9 +2919,9 @@ class AptiPrepApp {
       const groups = {
         '🔥 TOP 300 Science Series': [],
         'Quantitative Aptitude': [],
-        'General Science — Biology': [],
+        'General Science — Physics': [],
         'General Science — Chemistry': [],
-        'General Science — Physics': []
+        'General Science — Biology': []
       };
 
       if (this.rkChapters && this.rkChapters.length > 0) {
@@ -2955,9 +2955,9 @@ class AptiPrepApp {
       dd.innerHTML = html;
     } else if (s === 'science') {
       const groups = {
-        'General Science — Biology': [],
+        'General Science — Physics': [],
         'General Science — Chemistry': [],
-        'General Science — Physics': []
+        'General Science — Biology': []
       };
 
       chapsToDisplay.forEach(ch => {

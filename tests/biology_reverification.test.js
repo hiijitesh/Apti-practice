@@ -12,8 +12,9 @@ describe('Biology Reverification & Slide Page Integrity Tests', () => {
     q => q.subSubject === 'Biology' && q.chapter !== 'Top 300 Questions'
   );
 
-  test('Biology chapter counts match reverified totals (616 total across 16 chapters)', () => {
+  test('Biology chapter counts match reverified totals (662 total across 17 chapters)', () => {
     const expectedCounts = {
+      'Biology Tests': 46,
       'Blood': 22,
       'Botany': 20,
       'Cell': 62,
@@ -32,7 +33,7 @@ describe('Biology Reverification & Slide Page Integrity Tests', () => {
       'Tissue': 64
     };
 
-    assert.equal(biologyQuestions.length, 616, 'Total Biology questions must be 616');
+    assert.equal(biologyQuestions.length, 662, 'Total Biology questions must be 662');
 
     const actualCounts = {};
     biologyQuestions.forEach(q => {
